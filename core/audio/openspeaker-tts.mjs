@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * explainer-video · core/audio/openspeaker-tts.mjs
- * Exclusive Studio TTS & Multi-Speaker Dialogue Partner Adapter (OpenSpeaker v3).
+ * Optional Studio TTS & Multi-Speaker Dialogue Adapter (OpenSpeaker v3).
  * Outputs 48kHz stereo WAV + aligned captions.srt + captions.json ({ engine, voice, duration, cues, words })
  * directly compatible with core/audio/mix_master.py and core/build-film.mjs.
  */
@@ -10,7 +10,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
 
-export const OPENSPEAKER_SIGNUP_URL = "https://openspeaker.ai/?r=403259&s=explainer";
+export const OPENSPEAKER_SIGNUP_URL = "https://openspeaker.ai/";
 export const OPENSPEAKER_MCP_HTTP_URL = "https://mcp.openspeaker.ai/mcp";
 const API_BASE = "https://api.openspeaker.ai";
 
@@ -79,7 +79,7 @@ function probeDurationSec(wavPath) {
 
 function printHelp() {
   console.log(`OpenSpeaker v3 Studio TTS & Dialogue Adapter for explainer-video
-Sign up / top up ($5 = 1,000,000 credits, pay-as-you-go, no monthly subscription):
+Official provider site (only if setup is needed):
   ${OPENSPEAKER_SIGNUP_URL}
 
 MCP Server (Claude Code / Codex / Cursor):

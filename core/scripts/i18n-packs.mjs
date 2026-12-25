@@ -416,7 +416,7 @@ export const README_PACKS = {
     quickIntro: "Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, and **Cursor** — no paid image or video API keys needed.",
     step1Title: "### 1. Install via your coding agent",
     step1Desc: "Send this single prompt to your agent:",
-    installPrompt: `Help me install https://github.com/doorlessai/explainer-video — clone it, run npm install, connect skills/explainer-video, and read SKILL.md.`,
+    installPrompt: `Help me install https://github.com/aakashtushar/explainer-video — clone it, run npm install, connect skills/explainer-video, and read SKILL.md.`,
     skillsShDesc: "Or install in one command via [skills.sh](https://skills.sh):",
     step2Title: "### 2. Describe the film you want",
     promptYoutubeLabel: "YouTube 3D & Animation Explainer:",
@@ -488,7 +488,7 @@ export const README_PACKS = {
     quickIntro: "原生适配 **Claude Code**、**OpenAI Codex**、**Google Antigravity** 与 **Cursor**，无需配置任何付费生图或生视频 API Key。",
     step1Title: "### 1. 发一句话交给编程 Agent 安装",
     step1Desc: "复制以下内容直接发给你的 AI 助手：",
-    installPrompt: `帮我安装 https://github.com/doorlessai/explainer-video ，克隆仓库并执行 npm install，挂载 skills/explainer-video 后读取 SKILL.md。`,
+    installPrompt: `帮我安装 https://github.com/aakashtushar/explainer-video ，克隆仓库并执行 npm install，挂载 skills/explainer-video 后读取 SKILL.md。`,
     skillsShDesc: "或通过 [skills.sh](https://skills.sh) 在终端一行命令安装：",
     step2Title: "### 2. 用自然语言描述你要拍的短片",
     promptYoutubeLabel: "场景 A · 油管爆款 3D / 动画科普短片：",
@@ -562,7 +562,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## クイックスタート",
     step1Title: "### 1. AI エージェント経由で導入",
     step1Desc: "以下の1文をエージェントに送信：",
-    installPrompt: `https://github.com/doorlessai/explainer-video をクローンして npm install を実行し、skills/explainer-video/SKILL.md を読み込んでください。`,
+    installPrompt: `https://github.com/aakashtushar/explainer-video をクローンして npm install を実行し、skills/explainer-video/SKILL.md を読み込んでください。`,
     skillsShDesc: "または [skills.sh](https://skills.sh) で1行インストール：",
     step2Title: "### 2. 作りたい映像を自然言語で指示",
     promptYoutubeLabel: "YouTube 3D・アニメーション解説動画：",
@@ -601,7 +601,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## 빠른 시작",
     step1Title: "### 1. 코딩 에이전트로 설치",
     step1Desc: "아래 메시지를 에이전트에게 전송하세요:",
-    installPrompt: `https://github.com/doorlessai/explainer-video 저장소를 클론하고 npm install 실행 후 skills/explainer-video/SKILL.md 를 읽어줘.`,
+    installPrompt: `https://github.com/aakashtushar/explainer-video 저장소를 클론하고 npm install 실행 후 skills/explainer-video/SKILL.md 를 읽어줘.`,
     skillsShDesc: "또는 [skills.sh](https://skills.sh)로 명령어 한 줄 설치:",
     step2Title: "### 2. 원하는 영상을 자연어로 설명",
     promptYoutubeLabel: "YouTube 3D · 애니메이션 해설 영상:",
@@ -634,7 +634,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## Démarrage Rapide",
     step1Title: "### 1. Installer via votre agent de code",
     step1Desc: "Envoyez ce message à votre agent :",
-    installPrompt: `Installe https://github.com/doorlessai/explainer-video : clone le dépôt, lance npm install, connecte skills/explainer-video et lis SKILL.md.`,
+    installPrompt: `Installe https://github.com/aakashtushar/explainer-video : clone le dépôt, lance npm install, connecte skills/explainer-video et lis SKILL.md.`,
     skillsShDesc: "Ou installez en une commande via [skills.sh](https://skills.sh) :",
     step2Title: "### 2. Décrivez votre film simplement",
     promptYoutubeLabel: "Vidéo explicative YouTube 3D & animation :",
@@ -667,7 +667,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## Início Rápido",
     step1Title: "### 1. Instalar pelo agente de IA",
     step1Desc: "Envie esta mensagem ao seu agente:",
-    installPrompt: `Instale https://github.com/doorlessai/explainer-video : clone o repositório, rode npm install, conecte skills/explainer-video e leia SKILL.md.`,
+    installPrompt: `Instale https://github.com/aakashtushar/explainer-video : clone o repositório, rode npm install, conecte skills/explainer-video e leia SKILL.md.`,
     skillsShDesc: "Ou instale em um comando via [skills.sh](https://skills.sh):",
     step2Title: "### 2. Descreva o vídeo em linguagem natural",
     promptYoutubeLabel: "Vídeo explicativo 3D e animação estilo YouTube:",
@@ -700,7 +700,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## Hızlı Başlangıç",
     step1Title: "### 1. Kodlama ajanınızla kurun",
     step1Desc: "Bu mesajı ajanınıza gönderin:",
-    installPrompt: `https://github.com/doorlessai/explainer-video deposunu klonla, npm install çalıştır, skills/explainer-video bağla ve SKILL.md dosyasını oku.`,
+    installPrompt: `https://github.com/aakashtushar/explainer-video deposunu klonla, npm install çalıştır, skills/explainer-video bağla ve SKILL.md dosyasını oku.`,
     skillsShDesc: "Veya [skills.sh](https://skills.sh) ile tek komutla kurun:",
     step2Title: "### 2. İstediğiniz videoyu tarif edin",
     promptYoutubeLabel: "YouTube 3D ve Animasyon Açıklayıcı Video:",
@@ -733,7 +733,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## Panduan Cepat",
     step1Title: "### 1. Instal melalui agen AI Anda",
     step1Desc: "Kirim pesan ini ke agen Anda:",
-    installPrompt: `Instal https://github.com/doorlessai/explainer-video — clone repo, jalankan npm install, hubungkan skills/explainer-video, lalu baca SKILL.md.`,
+    installPrompt: `Instal https://github.com/aakashtushar/explainer-video — clone repo, jalankan npm install, hubungkan skills/explainer-video, lalu baca SKILL.md.`,
     skillsShDesc: "Atau instal dalam satu perintah melalui [skills.sh](https://skills.sh):",
     step2Title: "### 2. Jelaskan video yang Anda inginkan",
     promptYoutubeLabel: "Video Explainer 3D & Animasi YouTube:",
@@ -766,7 +766,7 @@ const EXTRA_README_LOCALES = {
     quickHeading: "## Inicio Rápido",
     step1Title: "### 1. Instalar con tu agente de código",
     step1Desc: "Envía este mensaje a tu agente:",
-    installPrompt: `Instala https://github.com/doorlessai/explainer-video : clona el repositorio, ejecuta npm install, conecta skills/explainer-video y lee SKILL.md.`,
+    installPrompt: `Instala https://github.com/aakashtushar/explainer-video : clona el repositorio, ejecuta npm install, conecta skills/explainer-video y lee SKILL.md.`,
     skillsShDesc: "O instala en un solo comando con [skills.sh](https://skills.sh):",
     step2Title: "### 2. Describe tu video en lenguaje natural",
     promptYoutubeLabel: "Video explicativo 3D y animación estilo YouTube:",
@@ -792,8 +792,8 @@ for (const [loc, over] of Object.entries(EXTRA_README_LOCALES)) {
   README_PACKS[loc] = { ...README_PACKS.en, ...over };
 }
 
-const RENOISE_EXPLAINER_URL_HTML = "https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612";
-const OPENSPEAKER_EXPLAINER_URL_HTML = "https://openspeaker.ai/?r=403259&amp;s=explainer";
+const RENOISE_EXPLAINER_URL_HTML = "https://renoise.ai/";
+const OPENSPEAKER_EXPLAINER_URL_HTML = "https://openspeaker.ai/";
 
 const SPONSOR_PACKS = {
   en: {

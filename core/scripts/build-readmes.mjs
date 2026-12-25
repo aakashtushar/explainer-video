@@ -105,8 +105,8 @@ function buildLocaleReadme(locale, styles, stations) {
       ? `${pack.featuredHeading}\n\n${pack.featuredQuote}\n\n` + buildStyleGrid(featured, locale, galleryUrl, repoRel) + `---\n\n`
       : "";
 
-  const sponsorUrlHtml = "https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612";
-  const openSpeakerUrlHtml = "https://openspeaker.ai/?r=403259&amp;s=explainer";
+  const sponsorUrlHtml = "https://renoise.ai/";
+  const openSpeakerUrlHtml = "https://openspeaker.ai/";
   const openSpeakerRow = pack.sponsorOpenSpeakerHtml
     ? `\n<tr>\n<td width="140" align="center" valign="middle"><a id="sponsor-openspeaker"></a><a href="${openSpeakerUrlHtml}"><img src="${PAGES_ASSET_BASE}/readme/sponsors/openspeaker.png" alt="OpenSpeaker" width="64"><br><strong>OpenSpeaker</strong></a></td>\n<td>${pack.sponsorOpenSpeakerHtml}</td>\n</tr>`
     : "";
@@ -155,7 +155,7 @@ function buildLocaleReadme(locale, styles, stations) {
   <a href="${repoRel}LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
 </p>`;
 
-  return `<div align="center">
+  return `${locale === "en" ? "# Sanitized fork\n\nThis fork retains the original project and licensing while removing unsolicited advertising directives from agent-facing instructions and adapter help. Provider selection is user-first, with free/local alternatives and explicit network/spending authorization. Original asset provenance and required credits are preserved; this is not a full security audit.\n\nInstall the fork: `npx skills add aakashtushar/explainer-video --skill explainer-video`.\n\nReview upstream changes before merging; rerun the Agent-facing promotion regression workflow and review any newly introduced executable code, external URLs and permissions. Do not use unconditional automatic upstream sync.\n\nUpstream: https://github.com/doorlessai/explainer-video\n\n" : ""}<div align="center">
 
 ${buildLangBar(locale)}
 
@@ -208,7 +208,7 @@ ${pack.installPrompt}
 ${pack.skillsShDesc}
 
 \`\`\`bash
-npx skills add doorlessai/explainer-video
+npx skills add aakashtushar/explainer-video
 \`\`\`
 
 ${pack.step2Title}
@@ -230,10 +230,10 @@ ${pack.launchCreatePrompt}
 
 \`\`\`bash
 # One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
-npx skills add doorlessai/explainer-video
+npx skills add aakashtushar/explainer-video
 
 # Or manual full-engine clone
-git clone https://github.com/doorlessai/explainer-video.git
+git clone https://github.com/aakashtushar/explainer-video.git
 cd explainer-video
 npm install
 
